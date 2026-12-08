@@ -1,0 +1,6 @@
+interface:
+  display_name: "白板教程视频制作 skill"
+  short_description: "先审口播与要点，再生成蓝色发光圆形讲者和手写白板，字幕区域留白"
+  default_prompt: "使用 $whiteboard-video-skill 处理我提供的视频，先生成两份确认稿和思维导图，等我确认后再剪辑出片。"
+policy:
+  allow_implicit_invocation: true
